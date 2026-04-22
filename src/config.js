@@ -1,0 +1,1 @@
+export let api = "http://37.27.29.18:8001/api/categories"
